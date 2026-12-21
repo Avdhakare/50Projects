@@ -29,7 +29,6 @@ Suggestions, improvements, and contributions are welcome!
 ## ⭐ Support
 
 If you find this repository useful, don't forget to give it a star!
-hello
 
 **50 Projects. 50 Learning Opportunities. One Journey to Grow! 💻✨**
 
